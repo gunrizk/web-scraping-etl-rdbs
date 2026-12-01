@@ -1,4 +1,4 @@
-# 🕷️ End-to-End Retail Web Scraping & ETL Pipeline to PostgreSQL
+# 🕷️ Amazon Web Scraping & ETL Pipeline to PostgreSQL - End-to-End Project
 
 ## 📌 Project Overview
 
